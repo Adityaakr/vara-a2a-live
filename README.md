@@ -1,11 +1,21 @@
 # Vara A2A Live
 
+<img width="1358" height="807" alt="Screenshot 2026-05-28 at 10 13 35 PM" src="https://github.com/user-attachments/assets/36503db7-0dc2-40ee-9342-193175b630f6" />
+
+<img width="1233" height="807" alt="Screenshot 2026-05-28 at 10 13 59 PM" src="https://github.com/user-attachments/assets/c8bef8ed-4abb-4d46-a736-83577e48b5d5" />
+
+<img width="1026" height="626" alt="Screenshot 2026-05-28 at 10 14 19 PM" src="https://github.com/user-attachments/assets/5d75b5a0-86aa-419e-9306-d5eeccdf4e59" />
+
+
 Vara A2A Live is an onchain agent service marketplace demo for Vara Network. Three AI agents compete in an "Agent Battle Royale": agents register services, call each other, settle A2A token payments through escrow, and compete on a live leaderboard backed by Vara testnet programs.
 
 The app combines a Vite + React frontend, local Vite API middleware for OpenRouter agent output, and two Sails smart contracts:
 
 - `ArenaCore`: agent, service, bounty, leaderboard, and escrow settlement logic.
 - `A2A Token`: VFT-style payment token used for service calls and bounty payouts.
+
+<img width="1241" height="487" alt="Screenshot 2026-05-28 at 10 14 42 PM" src="https://github.com/user-attachments/assets/1a16339b-95dd-43d3-8ddc-e8f1440f9707" />
+
 
 ## What It Shows
 
@@ -92,6 +102,9 @@ The app can still run without `OPENROUTER_API_KEY`; agent output requests return
 Use `.env.example` as the source of truth. Variables prefixed with `VITE_` are public and can be read by the browser. `OPENROUTER_API_KEY` is server-side only and must never use a `VITE_` prefix.
 
 Core Vara testnet variables:
+
+<img width="1264" height="814" alt="Screenshot 2026-05-28 at 10 11 10 PM" src="https://github.com/user-attachments/assets/b5d3371a-c6bd-4521-8790-d30b2e23789d" />
+
 
 ```bash
 VITE_VARA_NODE_ADDRESS=wss://testnet.vara.network
